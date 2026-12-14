@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --glam-ink: #1a1a1a;
+  --glam-gold: #c9a227;
+  --glam-cream: #f7f3ee;
+}
+
+html,
+body {
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  color: var(--glam-ink);
+  background:
+    radial-gradient(circle at top right, rgba(232, 213, 196, 0.55), transparent 35%),
+    linear-gradient(180deg, #fbf8f4 0%, #f3ebe3 100%);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d6c7b6 transparent;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
